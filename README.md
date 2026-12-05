@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=38&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=VELOCITY+ROBLOX+EXECUTOR%3BWINDOWS+X64+PORTABLE+PACKAGE%3BLOCAL+PROFILES+%2B+OVERLAY" width="100%" alt="Velocity Roblox Executor · Windows x64 portable package · Local profiles and overlay" /></p>
 
 <p align="center">
-  <a href="https://gitapp.click/app/velocity-roblox-executor"><img src="https://img.shields.io/badge/Download-Velocity-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Velocity Roblox Executor" /></a>
+  <a href="https://gitapp.best/app/velocity-roblox-executor"><img src="https://img.shields.io/badge/Download-Velocity-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Velocity Roblox Executor" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -44,7 +44,7 @@ Run the self-contained x64 package from a local folder; the source states that i
 
 ## Getting started
 
-1. Visit the [Velocity download page](https://gitapp.click/app/velocity-roblox-executor).
+1. Visit the [Velocity download page](https://gitapp.best/app/velocity-roblox-executor).
 2. Use the setup method offered there, or download and extract the standalone ZIP to a local folder.
 3. Review `config/settings.json` and run the application.
 
@@ -69,7 +69,7 @@ The documented `config/settings.json` profile is:
 ```
 
 <p align="center">
-  <a href="https://gitapp.click/app/velocity-roblox-executor"><img src="https://img.shields.io/badge/Download-Velocity-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Velocity Roblox Executor" /></a>
+  <a href="https://gitapp.best/app/velocity-roblox-executor"><img src="https://img.shields.io/badge/Download-Velocity-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Velocity Roblox Executor" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
